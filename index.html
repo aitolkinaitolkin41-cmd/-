@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+
+<html lang="mn">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Мини Дэлгүүр</title>
+
+    <style>
+
+        body {
+
+            font-family: Arial, sans-serif;
+
+            margin: 0;
+
+            background: #f5f5f5;
+
+        }
+
+        header {
+
+            background: #2e7d32;
+
+            color: white;
+
+            padding: 20px;
+
+            text-align: center;
+
+        }
+
+        nav {
+
+            background: #1b5e20;
+
+            padding: 10px;
+
+            text-align: center;
+
+        }
+
+        nav a {
+
+            color: white;
+
+            text-decoration: none;
+
+            margin: 15px;
+
+            font-weight: bold;
+
+        }
+
+        .container {
+
+            padding: 20px;
+
+        }
+
+        h2 {
+
+            color: #2e7d32;
+
+        }
+
+        .products {
+
+            display: grid;
+
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+
+            gap: 20px;
+
+        }
+
+        .card {
+
+            background: white;
+
+            border-radius: 10px;
+
+            padding: 15px;
+
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+            text-align: center;
+
+        }
+
+        .card img {
+
+            width: 100%;
+
+            height: 180px;
+
+            object-fit: cover;
+
+            border-radius: 10px;
+
+        }
+
+        .price {
+
+            color: #e53935;
+
+            font-size: 20px;
+
+            font-weight: bold;
+
+        }
+
+        button {
+
+            background: #2e7d32;
+
+            color: white;
+
+            border: none;
+
+            padding: 10px 15px;
+
+            border-radius: 5px;
+
+            cursor: pointer;
+
+        }
+
+        button:hover {
+
+            background: #1b5e20;
+
+        }
+
+        footer {
+
+            background: #2e7d32;
+
+            color: white;
+
+            text-align: center;
+
+            padding: 15px;
+
+            margin-top: 30px;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>🛒 Мини Дэлгүүр</h1>
+
+    <p>Гэр ахуй болон хүнсний барааны онлайн дэлгүүр</p>
+
+</header>
+
+<nav>
+
+    <a href="#">Нүүр</a>
+
+    <a href="#">Хүнс</a>
+
+    <a href="#">Гэр Ахуй</a>
+
+    <a href="#">Холбоо Барих</a>
+
+</nav>
+
+<div class="container">
+
+    <h2>🥛 Хүнсний Бараа</h2>
+
+    <div class="products">
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1585238342024-78d387f4a707?q=80&w=800" alt="">
+
+            <h3>Сүү</h3>
+
+            <p class="price">4500₮</p>
+
+            <button>Сагслах</button>
+
+        </div>
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?q=80&w=800" alt="">
+
+            <h3>Талх</h3>
+
+            <p class="price">2800₮</p>
+
+            <button>Сагслах</button>
+
+        </div>
+
+    </div>
+
+    <h2 style="margin-top:40px;">🧴 Гэр Ахуйн Бараа</h2>
+
+    <div class="products">
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1583947582886-f40ec95dd752?q=80&w=800" alt="">
+
+            <h3>Аяга Таваг</h3>
+
+            <p class="price">15000₮</p>
+
+            <button>Сагслах</button>
+
+        </div>
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=800" alt="">
+
+            <h3>Цэвэрлэгээний Бодис</h3>
+
+            <p class="price">8900₮</p>
+
+            <button>Сагслах</button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+
+    <p>© 2026 Мини Дэлгүүр | Бүх эрх хуулиар хамгаалагдсан</p>
+
+</footer>
+
+</body>
+
+</html>
